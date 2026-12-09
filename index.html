@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>良辰的书桌</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;background:#eef2f0;color:#1f2a27;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:12vh 20px 40px}
+main{max-width:640px;width:100%}
+.host{font-size:13px;letter-spacing:.08em;color:#3f7d6b;text-transform:lowercase}
+h1{font-size:clamp(32px,7vw,52px);margin:10px 0 14px;line-height:1.15}
+.sub{font-size:17px;opacity:.75;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:44px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h3{font-size:17px;margin-bottom:6px;color:#3f7d6b}
+.card p{font-size:14px;opacity:.6}
+footer{margin-top:auto;padding-top:60px;font-size:13px;opacity:.5}
+</style></head>
+<body><main><span class="host">liang.wwxx.uk</span><h1>一张安静的书桌。</h1><p class="sub">在这里慢慢写网文、攒灵感、存草稿。</p>
+<div class="grid"><div class="card"><h3>正在写</h3><p>即将更新</p></div><div class="card"><h3>灵感本</h3><p>即将更新</p></div><div class="card"><h3>书单</h3><p>即将更新</p></div></div></main>
+<footer>© <span id="y"></span> 良辰</footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+</body></html>
